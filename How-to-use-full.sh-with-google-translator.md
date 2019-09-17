@@ -23,6 +23,7 @@ Details about har file
 
 Just remembering, it did not appear in the video correctly, but in the attached image below, you can see where to download the har file, by default full.sh works with the name har.har, so at the time of saving the har file, rename it to har.har. See the image below:
 
+[har.file location in the firefox](https://imgur.com/a/PrQsjWb)
 ![har.file location in the firefox browser](https://imgur.com/a/PrQsjWb)
 
 
