@@ -29,7 +29,7 @@ Just remembering, it did not appear in the video correctly, but in the attached 
 
 
 
-Note: I have tested on a non-proxy internet network, but I think it works even with proxy restrictions. One of the codes for numbering mp3 segment sequences to allow efficient use of the "cat" command within full.sh I managed by asking at https://unix.stackexchange.com/questions/539740/placing-matching-occurrence-number- to-the-left-side-of-the-occurrence-itself. So part of the credit goes to the first user who answered this question.
+Note: I have tested on a non-proxy internet network, but I think it works even with proxy restrictions. One of the codes for numbering mp3 segment sequences to allow efficient use of the "cat" command within full.sh I managed by asking at https://stackoverflow.com/a/57847791/10824251. So part of the credit goes to the first user who answered this question.
 
 
 
